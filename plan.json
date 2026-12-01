@@ -62,6 +62,12 @@
   "caption": "Nearly 15% of claims sent to private payers are initially denied. More than half of those are paid in the end, but only after appeals that cost time and money. (Premier Inc. survey, 2024)\n\nThe cheapest denial is the one that never happens: clean data at registration, verified eligibility, accurate codes.\n\n#claimdenials #denialmanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
   "status": "pending"
  },
+ "2026-11-24-reel": {
+  "topic": "Reel: How a US doctor actually gets paid",
+  "video": "reels/1123_reel.mp4",
+  "status": "pending",
+  "caption": "From registration to the patient statement: the 9 steps every claim goes through.\n\nWhich step do you work in?\n\nFollow @rcm.axis for one RCM tip a day.\n\n#medicalbilling #medicalcoding #revenuecyclemanagement #rcm #arcaller #healthcarecareers"
+ },
  "2026-11-25": {
   "topic": "Carousel \"5 denial codes every AR caller should know\" (7 slides)",
   "files": [
@@ -82,6 +88,20 @@
    "posts/1126.jpg"
   ],
   "caption": "Three roles people mix up all the time.\n\nCoders translate the visit into codes. Billers turn codes into clean claims. AR callers make sure those claims actually get paid.\n\nThinking about a career in US healthcare revenue? Start by knowing which role fits you.\n\n#medicalcoding #medicalbilling #arcaller #healthcarecareers #rcmcareers #revenuecyclemanagement",
+  "status": "pending"
+ },
+ "2026-11-26-reel": {
+  "topic": "Reel: 5 denial codes every AR caller must know",
+  "video": "reels/1125_reel.mp4",
+  "status": "pending",
+  "caption": "CO-16, CO-97, CO-29, CO-50 and PR-1, with the next move for each.\n\nSave this for your next AR shift.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#arcaller #denialmanagement #accountsreceivable #medicalbilling #rcm #medicalcoding"
+ },
+ "2026-11-26-tg": {
+  "topic": "Single \"Happy Thanksgiving: thank you to the people who get practices paid\"",
+  "files": [
+   "posts/1126_tg.jpg"
+  ],
+  "caption": "Happy Thanksgiving to everyone who keeps US healthcare revenue moving.\n\nFront desk teams, coders, billers, AR callers and credentialing specialists: the claims that get paid start with your work, and most of it happens where patients never see it.\n\nWe're grateful to build RCMAXIS alongside people who do this every day.\n\n#thanksgiving #medicalbilling #rcm #medicalcoding #arcaller",
   "status": "pending"
  },
  "2026-11-27": {
@@ -105,6 +125,12 @@
   "caption": "Coverage changes more often than patients remember. Plans renew, jobs change, deductibles reset.\n\nA two-minute eligibility check at scheduling saves weeks of rework after a denial.\n\n#frontdesk #eligibilityverification #medicalbilling #practicemanagement #rcm",
   "status": "pending"
  },
+ "2026-11-28-reel": {
+  "topic": "Reel: Why new doctors can't bill for months",
+  "video": "reels/1127_reel.mp4",
+  "status": "pending",
+  "caption": "Credentialing, explained: why a new provider often waits 90 days or more before the first claim pays, and how to avoid it.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#credentialing #providerenrollment #caqh #medicalbilling #rcm #practicemanagement"
+ },
  "2026-11-29": {
   "topic": "Single \"About RCMAXIS\"",
   "files": [
@@ -124,6 +150,12 @@
   ],
   "caption": "Two insurance plans don't mean double payment. They mean billing in the right order.\n\nHow does your team confirm which plan is primary?\n\n#coordinationofbenefits #medicalbilling #eligibilityverification #rcm #practicemanagement",
   "status": "pending"
+ },
+ "2026-11-30-reel": {
+  "topic": "Reel: 4 checks before you hit submit",
+  "video": "reels/1130_reel.mp4",
+  "status": "pending",
+  "caption": "4 checks before every claim goes out: eligibility, demographics, codes, auth and modifiers.\n\nWhich one catches the most errors at your desk?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
  },
  "2026-12-01": {
   "topic": "Clean claim rate",
@@ -146,6 +178,12 @@
   "caption": "An EOB looks busy, but five fields tell you most of the story. Learn to read them fast and underpayments stop hiding.\n\nSave this for posting day.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
   "status": "pending"
  },
+ "2026-12-02-reel": {
+  "topic": "Reel: Read this EOB line in 10 seconds",
+  "video": "reels/1202_reel.mp4",
+  "status": "pending",
+  "caption": "Billed, allowed, paid, patient responsibility. One EOB line, decoded.\n\nSave this for the next EOB you post.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ },
  "2026-12-03": {
   "topic": "A day in the life of an AR caller",
   "files": [
@@ -166,6 +204,20 @@
   "caption": "Most prior auth denials are avoidable. Five rules your front desk and billing team can use today.\n\nShare this with the team that handles auths.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
   "status": "pending"
  },
+ "2026-12-04-greet": {
+  "topic": "Happy Hanukkah.",
+  "files": [
+   "posts/1204_greet.jpg"
+  ],
+  "caption": "Happy Hanukkah to everyone celebrating, from all of us at RCMAXIS. Wishing you eight nights of light and peace.\n\n#happyhanukkah #hanukkah #rcmaxis #healthcare #medicalbilling",
+  "status": "skip"
+ },
+ "2026-12-04-reel": {
+  "topic": "Reel: Does this need prior auth?",
+  "video": "reels/1204_reel.mp4",
+  "status": "pending",
+  "caption": "Pause and answer before the reveal. How many did you get right?\n\nAuth rules vary by payer and plan, so always check the payer's list.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ },
  "2026-12-05": {
   "topic": "Document why, not just what.",
   "files": [
@@ -181,6 +233,12 @@
   ],
   "caption": "Skills can be taught. These traits are what make people great at revenue cycle work.\n\nWhich one describes you best?\n\n#rcmaxis #rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
   "status": "pending"
+ },
+ "2026-12-06-reel": {
+  "topic": "Reel: Rejection or denial? Not the same thing",
+  "video": "reels/1206_reel.mp4",
+  "status": "pending",
+  "caption": "A rejected claim was never processed. A denied claim was processed and not paid. Different problem, different fix.\n\nWhich one do you see more?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
  },
  "2026-12-07": {
   "topic": "Rejection vs. denial",
@@ -200,6 +258,12 @@
   ],
   "caption": "Same patient, same age, different payer. Medicare Advantage claims go to the private plan, not to Medicare.\n\n#medicare #medicareadvantage #medicalbilling #eligibilityverification #rcm",
   "status": "pending"
+ },
+ "2026-12-08-reel": {
+  "topic": "Reel: Medicare vs Medicare Advantage in 20 seconds",
+  "video": "reels/1208_reel.mp4",
+  "status": "pending",
+  "caption": "Same patient age, very different billing rules. Know which one you're billing before the claim goes out.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
  },
  "2026-12-09": {
   "topic": "5 modifiers every coder should know",
@@ -223,6 +287,12 @@
   "caption": "Thinking about a coding certification? CPC and CCS lead to different settings. Choose the one that fits where you want to work.\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
   "status": "pending"
  },
+ "2026-12-10-reel": {
+  "topic": "Reel: 5 modifiers every coder should know",
+  "video": "reels/1210_reel.mp4",
+  "status": "pending",
+  "caption": "25, 59, 26, 50 and 76. Save this for your next coding shift.\n\nWhich modifier gets denied most at your work?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ },
  "2026-12-11": {
   "topic": "Appeals that win",
   "files": [
@@ -244,6 +314,12 @@
   "caption": "The denial code tells you what happened. The remark code usually tells you how to fix it. Read both before you act.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
   "status": "pending"
  },
+ "2026-12-12-reel": {
+  "topic": "Reel: POV: your first week as an AR caller",
+  "video": "reels/1212_reel.mp4",
+  "status": "pending",
+  "caption": "Every AR caller remembers their first recovered claim.\n\nWhat was your first week like?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Lobby Time\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ },
  "2026-12-13": {
   "topic": "Specialty RCM is different.",
   "files": [
@@ -263,6 +339,12 @@
   ],
   "caption": "Credentialing, enrollment and contracting are three different steps. Skip one and claims deny.\n\n#credentialing #providerenrollment #caqh #medicalbilling #rcm",
   "status": "pending"
+ },
+ "2026-12-14-reel": {
+  "topic": "Reel: Your RCM career path",
+  "video": "reels/1214_reel.mp4",
+  "status": "pending",
+  "caption": "Every step builds on the one before it.\n\nWhere are you on this path right now?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Lobby Time\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
  },
  "2026-12-15": {
   "topic": "Days in AR",
@@ -285,6 +367,12 @@
   "caption": "Patient balances are easiest to collect before the patient leaves. Five habits that help.\n\nShare this with your front desk.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
   "status": "pending"
  },
+ "2026-12-16-reel": {
+  "topic": "Reel: 3 claim errors that cost US clinics money every week",
+  "video": "reels/1216_reel.mp4",
+  "status": "pending",
+  "caption": "Three errors, all preventable at the front end.\n\nWhich one does your team fight most?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ },
  "2026-12-17": {
   "topic": "Your path into US RCM",
   "files": [
@@ -306,6 +394,12 @@
   "caption": "January brings new deductibles, new codes and new rates. Use this checklist to get ready in December.\n\nSave it for the last week of the year.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
   "status": "pending"
  },
+ "2026-12-18-reel": {
+  "topic": "Reel: Guess the denial code",
+  "video": "reels/1218_reel.mp4",
+  "status": "pending",
+  "caption": "How many did you get before the reveal? Drop your score below.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ },
  "2026-12-19": {
   "topic": "Check the payer portal before you call.",
   "files": [
@@ -321,6 +415,12 @@
   ],
   "caption": "Interested in a career in US revenue cycle management? Follow along. We share what we know as we build, and opportunities will be posted here first.\n\n#rcmaxis #rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
   "status": "pending"
+ },
+ "2026-12-20-reel": {
+  "topic": "Reel: Your payer call checklist",
+  "video": "reels/1220_reel.mp4",
+  "status": "pending",
+  "caption": "No reference number, no proof the call happened.\n\nSave this for your next payer call.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
  },
  "2026-12-21": {
   "topic": "Eligibility denials: 4 causes and fixes",
@@ -342,6 +442,12 @@
   "caption": "Holiday weeks are slow for payers too. Get clean claims out early and plan for delays into January.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
   "status": "pending"
  },
+ "2026-12-22-reel": {
+  "topic": "Reel: We're building a remote US RCM team",
+  "video": "reels/1222_reel.mp4",
+  "status": "pending",
+  "caption": "We're growing, and openings will go on this page first.\n\nWhich role should we hire for first?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ },
  "2026-12-23": {
   "topic": "New patient or established?",
   "files": [
@@ -362,6 +468,20 @@
   "caption": "Technical knowledge gets you into AR. These habits make you great at it.\n\nWhich one are you working on?\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
   "status": "pending"
  },
+ "2026-12-24-greet": {
+  "topic": "Home for the holidays.",
+  "files": [
+   "posts/1224_greet.jpg"
+  ],
+  "caption": "Christmas Eve wishes from RCMAXIS. Thank you to everyone who keeps US healthcare running, especially this week.\n\n#christmaseve #rcmaxis #healthcare #medicalbilling #rcm",
+  "status": "skip"
+ },
+ "2026-12-24-reel": {
+  "topic": "Reel: Christmas Eve in US medical billing",
+  "video": "reels/1224_reel.mp4",
+  "status": "pending",
+  "caption": "Happy holidays from RCMAXIS to every AR caller, coder and biller working this week.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Lobby Time\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ },
  "2026-12-25": {
   "topic": "Merry Christmas from RCMAXIS.",
   "files": [
@@ -377,6 +497,20 @@
   ],
   "caption": "The last week of the year is a good time to clean up old AR before it gets older.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
   "status": "pending"
+ },
+ "2026-12-26-greet": {
+  "topic": "Happy Kwanzaa.",
+  "files": [
+   "posts/1226_greet.jpg"
+  ],
+  "caption": "Happy Kwanzaa to everyone celebrating, from all of us at RCMAXIS.\n\n#happykwanzaa #kwanzaa #rcmaxis #healthcare",
+  "status": "skip"
+ },
+ "2026-12-26-reel": {
+  "topic": "Reel: Year-end AR: 4 things before Dec 31",
+  "video": "reels/1226_reel.mp4",
+  "status": "pending",
+  "caption": "The last week of the year is the time to clear what's left.\n\nWhat's on your year-end list?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
  },
  "2026-12-27": {
   "topic": "2026: the year RCMAXIS began.",
@@ -400,6 +534,12 @@
   "caption": "Every field has its own language. Five RCM terms to learn first.\n\nWhich term confused you most when you started?\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
   "status": "pending"
  },
+ "2026-12-28-reel": {
+  "topic": "Reel: Jan 1 resets: get ready",
+  "video": "reels/1228_reel.mp4",
+  "status": "pending",
+  "caption": "January is when eligibility checks matter most.\n\nIs your team ready?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ },
  "2026-12-29": {
   "topic": "Deductible vs. copay vs. coinsurance",
   "files": [
@@ -420,6 +560,12 @@
   "caption": "Five revenue cycle goals for 2027. Pick one and start in January.\n\nSave this for your planning.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
   "status": "pending"
  },
+ "2026-12-30-reel": {
+  "topic": "Reel: 5 things you learned with @rcm.axis",
+  "video": "reels/1230_reel.mp4",
+  "status": "pending",
+  "caption": "Thanks for learning with us this month. More in January.\n\nWhat should we cover next?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ },
  "2026-12-31": {
   "topic": "See you in 2027.",
   "files": [
@@ -428,126 +574,424 @@
   "caption": "Happy New Year from RCMAXIS. See you in 2027.\n\n#happynewyear #rcmaxis #medicalbilling #rcm #healthcarecareers",
   "status": "pending"
  },
- "2026-11-24-reel": {
-  "topic": "Reel: How a US doctor actually gets paid",
-  "video": "reels/1123_reel.mp4",
-  "status": "pending",
-  "caption": "From registration to the patient statement: the 9 steps every claim goes through.\n\nWhich step do you work in?\n\nFollow @rcm.axis for one RCM tip a day.\n\n#medicalbilling #medicalcoding #revenuecyclemanagement #rcm #arcaller #healthcarecareers"
- },
- "2026-11-26-reel": {
-  "topic": "Reel: 5 denial codes every AR caller must know",
-  "video": "reels/1125_reel.mp4",
-  "status": "pending",
-  "caption": "CO-16, CO-97, CO-29, CO-50 and PR-1, with the next move for each.\n\nSave this for your next AR shift.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#arcaller #denialmanagement #accountsreceivable #medicalbilling #rcm #medicalcoding"
- },
- "2026-11-28-reel": {
-  "topic": "Reel: Why new doctors can't bill for months",
-  "video": "reels/1127_reel.mp4",
-  "status": "pending",
-  "caption": "Credentialing, explained: why a new provider often waits 90 days or more before the first claim pays, and how to avoid it.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#credentialing #providerenrollment #caqh #medicalbilling #rcm #practicemanagement"
- },
- "2026-11-26-tg": {
-  "topic": "Single \"Happy Thanksgiving: thank you to the people who get practices paid\"",
+ "2027-01-01": {
+  "topic": "5 things that change in January",
   "files": [
-   "posts/1126_tg.jpg"
+   "posts/0101_s1.jpg",
+   "posts/0101_s2.jpg",
+   "posts/0101_s3.jpg",
+   "posts/0101_s4.jpg",
+   "posts/0101_s5.jpg",
+   "posts/0101_s6.jpg"
   ],
-  "caption": "Happy Thanksgiving to everyone who keeps US healthcare revenue moving.\n\nFront desk teams, coders, billers, AR callers and credentialing specialists: the claims that get paid start with your work, and most of it happens where patients never see it.\n\nWe're grateful to build RCMAXIS alongside people who do this every day.\n\n#thanksgiving #medicalbilling #rcm #medicalcoding #arcaller",
-  "status": "pending"
+  "caption": "January 1 resets more than the calendar. Five things that change for US practices, and what to do about each.\n\nSave this for your January checklist.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
+  "status": "skip"
  },
- "2026-11-30-reel": {
-  "topic": "Reel: 4 checks before you hit submit",
-  "video": "reels/1130_reel.mp4",
-  "status": "pending",
-  "caption": "4 checks before every claim goes out: eligibility, demographics, codes, auth and modifiers.\n\nWhich one catches the most errors at your desk?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-01-greet": {
+  "topic": "Hello, 2027.",
+  "files": [
+   "posts/0101_greet.jpg"
+  ],
+  "caption": "Happy New Year from RCMAXIS. Thank you for being here. Let's make 2027 a year of clean claims and new careers.\n\n#happynewyear #2027 #rcmaxis #medicalbilling #rcm",
+  "status": "skip"
  },
- "2026-12-02-reel": {
-  "topic": "Reel: Read this EOB line in 10 seconds",
-  "video": "reels/1202_reel.mp4",
-  "status": "pending",
-  "caption": "Billed, allowed, paid, patient responsibility. One EOB line, decoded.\n\nSave this for the next EOB you post.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-02": {
+  "topic": "Deductibles just reset.",
+  "files": [
+   "posts/0102.jpg"
+  ],
+  "caption": "January means reset deductibles. Patients owe more early in the year, so estimates and time-of-service collection matter most now.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
+  "status": "skip"
  },
- "2026-12-04-reel": {
-  "topic": "Reel: Does this need prior auth?",
-  "video": "reels/1204_reel.mp4",
-  "status": "pending",
-  "caption": "Pause and answer before the reveal. How many did you get right?\n\nAuth rules vary by payer and plan, so always check the payer's list.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-02-reel": {
+  "topic": "Reel: Why claims deny in January",
+  "video": "reels/0102_reel.mp4",
+  "status": "skip",
+  "caption": "Why January claims deny: 3 reasons and the fix for each.\n\nWhich one do you see most?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #arcaller #denialmanagement #rcm #revenuecyclemanagement #healthcarecareers"
  },
- "2026-12-06-reel": {
-  "topic": "Reel: Rejection or denial? Not the same thing",
-  "video": "reels/1206_reel.mp4",
-  "status": "pending",
-  "caption": "A rejected claim was never processed. A denied claim was processed and not paid. Different problem, different fix.\n\nWhich one do you see more?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-03": {
+  "topic": "Learn one new RCM skill in 2027.",
+  "files": [
+   "posts/0103.jpg"
+  ],
+  "caption": "One skill, learned well, changes a career. Which RCM skill are you working on this year?\n\nTell us below.\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
+  "status": "skip"
  },
- "2026-12-08-reel": {
-  "topic": "Reel: Medicare vs Medicare Advantage in 20 seconds",
-  "video": "reels/1208_reel.mp4",
-  "status": "pending",
-  "caption": "Same patient age, very different billing rules. Know which one you're billing before the claim goes out.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-04": {
+  "topic": "January eligibility checklist",
+  "files": [
+   "posts/0104_s1.jpg",
+   "posts/0104_s2.jpg",
+   "posts/0104_s3.jpg",
+   "posts/0104_s4.jpg",
+   "posts/0104_s5.jpg"
+  ],
+  "caption": "Coverage changes over the holidays. A January eligibility check on every patient prevents weeks of rework.\n\nShare this with your front desk.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
+  "status": "skip"
  },
- "2026-12-10-reel": {
-  "topic": "Reel: 5 modifiers every coder should know",
-  "video": "reels/1210_reel.mp4",
-  "status": "pending",
-  "caption": "25, 59, 26, 50 and 76. Save this for your next coding shift.\n\nWhich modifier gets denied most at your work?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-04-reel": {
+  "topic": "Reel: CO or PR?",
+  "video": "reels/0104_reel.mp4",
+  "status": "skip",
+  "caption": "CO or PR? Test yourself on three adjustments.\n\nHow many did you get right?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#arcaller #paymentposting #denialmanagement #medicalbilling #rcm #medicalcoding"
  },
- "2026-12-12-reel": {
-  "topic": "Reel: POV: your first week as an AR caller",
-  "video": "reels/1212_reel.mp4",
-  "status": "pending",
-  "caption": "Every AR caller remembers their first recovered claim.\n\nWhat was your first week like?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Lobby Time\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-05": {
+  "topic": "3 denials to expect in January",
+  "files": [
+   "posts/0105.jpg"
+  ],
+  "caption": "Three denials that spike every January, and why. Which one hits your desk most?\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
+  "status": "skip"
  },
- "2026-12-14-reel": {
-  "topic": "Reel: Your RCM career path",
-  "video": "reels/1214_reel.mp4",
-  "status": "pending",
-  "caption": "Every step builds on the one before it.\n\nWhere are you on this path right now?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Lobby Time\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-06": {
+  "topic": "How coders stay current each January",
+  "files": [
+   "posts/0106_s1.jpg",
+   "posts/0106_s2.jpg",
+   "posts/0106_s3.jpg",
+   "posts/0106_s4.jpg",
+   "posts/0106_s5.jpg"
+  ],
+  "caption": "Every January the CPT code set changes. How coders keep up, and where old codes cause new denials.\n\n#medicalcoding #medicalbilling #rcm #revenuecyclemanagement #healthcarecareers",
+  "status": "skip"
  },
- "2026-12-16-reel": {
-  "topic": "Reel: 3 claim errors that cost US clinics money every week",
-  "video": "reels/1216_reel.mp4",
-  "status": "pending",
-  "caption": "Three errors, all preventable at the front end.\n\nWhich one does your team fight most?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-06-reel": {
+  "topic": "Reel: 3 checks on a new insurance card",
+  "video": "reels/0106_reel.mp4",
+  "status": "skip",
+  "caption": "3 things to check on every new insurance card.\n\nWhich one do you see most?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#frontdesk #eligibilityverification #medicalbilling #rcm #practicemanagement"
  },
- "2026-12-18-reel": {
-  "topic": "Reel: Guess the denial code",
-  "video": "reels/1218_reel.mp4",
-  "status": "pending",
-  "caption": "How many did you get before the reveal? Drop your score below.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-07": {
+  "topic": "Update your superbill.",
+  "files": [
+   "posts/0107.jpg"
+  ],
+  "caption": "A five-minute superbill review in January can prevent months of avoidable denials.\n\n#medicalcoding #medicalbilling #rcm #revenuecyclemanagement #healthcarecareers",
+  "status": "skip"
  },
- "2026-12-20-reel": {
-  "topic": "Reel: Your payer call checklist",
-  "video": "reels/1220_reel.mp4",
-  "status": "pending",
-  "caption": "No reference number, no proof the call happened.\n\nSave this for your next payer call.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-08": {
+  "topic": "Collect at the visit: 4 steps",
+  "files": [
+   "posts/0108_s1.jpg",
+   "posts/0108_s2.jpg",
+   "posts/0108_s3.jpg",
+   "posts/0108_s4.jpg",
+   "posts/0108_s5.jpg"
+  ],
+  "caption": "Patient balances are easiest to collect at the visit. Four steps that make it routine.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
+  "status": "skip"
  },
- "2026-12-22-reel": {
-  "topic": "Reel: We're building a remote US RCM team",
-  "video": "reels/1222_reel.mp4",
-  "status": "pending",
-  "caption": "We're growing, and openings will go on this page first.\n\nWhich role should we hire for first?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-08-reel": {
+  "topic": "Reel: Your first week as an AR caller",
+  "video": "reels/0108_reel.mp4",
+  "status": "skip",
+  "caption": "POV: your first week as an AR caller.\n\nWhat was your first week like?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Lobby Time\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#arcaller #accountsreceivable #rcmcareers #medicalbilling #healthcarecareers"
  },
- "2026-12-24-reel": {
-  "topic": "Reel: Christmas Eve in US medical billing",
-  "video": "reels/1224_reel.mp4",
-  "status": "pending",
-  "caption": "Happy holidays from RCMAXIS to every AR caller, coder and biller working this week.\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Lobby Time\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-09": {
+  "topic": "What does a credentialing specialist do?",
+  "files": [
+   "posts/0109.jpg"
+  ],
+  "caption": "Credentialing is one of the quietest and most important roles in RCM. Here's what the job looks like.\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
+  "status": "skip"
  },
- "2026-12-26-reel": {
-  "topic": "Reel: Year-end AR: 4 things before Dec 31",
-  "video": "reels/1226_reel.mp4",
-  "status": "pending",
-  "caption": "The last week of the year is the time to clear what's left.\n\nWhat's on your year-end list?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-10": {
+  "topic": "Consistency beats intensity.",
+  "files": [
+   "posts/0110.jpg"
+  ],
+  "caption": "Small daily habits win in revenue cycle work. What's one habit that keeps your AR moving?\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
+  "status": "skip"
  },
- "2026-12-28-reel": {
-  "topic": "Reel: Jan 1 resets: get ready",
-  "video": "reels/1228_reel.mp4",
-  "status": "pending",
-  "caption": "January is when eligibility checks matter most.\n\nIs your team ready?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-10-reel": {
+  "topic": "Reel: Group codes in 10 seconds",
+  "video": "reels/0110_reel.mp4",
+  "status": "skip",
+  "caption": "Group codes in 10 seconds: CO, PR, OA, PI.\n\nWhich one do you see most?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#paymentposting #arcaller #medicalbilling #rcm #revenuecyclemanagement"
  },
- "2026-12-30-reel": {
-  "topic": "Reel: 5 things you learned with @rcm.axis",
-  "video": "reels/1230_reel.mp4",
-  "status": "pending",
-  "caption": "Thanks for learning with us this month. More in January.\n\nWhat should we cover next?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
+ "2027-01-11": {
+  "topic": "CARC vs. RARC",
+  "files": [
+   "posts/0111_s1.jpg",
+   "posts/0111_s2.jpg",
+   "posts/0111_s3.jpg",
+   "posts/0111_s4.jpg",
+   "posts/0111_s5.jpg",
+   "posts/0111_s6.jpg"
+  ],
+  "caption": "CARC tells you why. RARC tells you what to do next. Read both before working a denial.\n\nSave this for posting day.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
+  "status": "skip"
+ },
+ "2027-01-12": {
+  "topic": "Group codes: who owns the balance?",
+  "files": [
+   "posts/0112.jpg"
+  ],
+  "caption": "Every adjustment starts with a group code. Know these four and you know who owns the balance.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
+  "status": "skip"
+ },
+ "2027-01-12-reel": {
+  "topic": "Reel: Which Medicare part pays?",
+  "video": "reels/0112_reel.mp4",
+  "status": "skip",
+  "caption": "Which Medicare part pays? Three quick scenarios.\n\nHow many did you get right?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicare #medicalbilling #medicalcoding #rcm #healthcarecareers"
+ },
+ "2027-01-13": {
+  "topic": "How to work a denial in 5 steps",
+  "files": [
+   "posts/0113_s1.jpg",
+   "posts/0113_s2.jpg",
+   "posts/0113_s3.jpg",
+   "posts/0113_s4.jpg",
+   "posts/0113_s5.jpg",
+   "posts/0113_s6.jpg"
+  ],
+  "caption": "Five steps to work any denial, from reading the codes to stopping it from coming back.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
+  "status": "skip"
+ },
+ "2027-01-14": {
+  "topic": "Track your first-pass rate from week one.",
+  "files": [
+   "posts/0114.jpg"
+  ],
+  "caption": "Start 2027 by measuring first-pass payment. You can't improve what you don't track.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
+  "status": "skip"
+ },
+ "2027-01-14-greet": {
+  "topic": "Happy Lohri, Uttarayan, Makar Sankranti and Pongal.",
+  "files": [
+   "posts/0114_greet.jpg"
+  ],
+  "caption": "Happy Lohri, Uttarayan, Makar Sankranti and Pongal from all of us at RCMAXIS. Wishing you and your family a joyful harvest season.\n\n#makarsankranti #uttarayan #pongal #lohri #rcmaxis",
+  "status": "skip"
+ },
+ "2027-01-14-reel": {
+  "topic": "Reel: Work a denial in 5 steps",
+  "video": "reels/0114_reel.mp4",
+  "status": "skip",
+  "caption": "How to work a denial in 5 steps.\n\nWhich one do you see most?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#denialmanagement #arcaller #medicalbilling #rcm #revenuecyclemanagement"
+ },
+ "2027-01-15": {
+  "topic": "Medicare Parts A, B, C and D",
+  "files": [
+   "posts/0115_s1.jpg",
+   "posts/0115_s2.jpg",
+   "posts/0115_s3.jpg",
+   "posts/0115_s4.jpg",
+   "posts/0115_s5.jpg",
+   "posts/0115_s6.jpg"
+  ],
+  "caption": "Medicare has four parts, and billing the wrong one is a guaranteed denial. Here's who covers what.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
+  "status": "skip"
+ },
+ "2027-01-16": {
+  "topic": "4 habits of great remote RCM pros",
+  "files": [
+   "posts/0116.jpg"
+  ],
+  "caption": "Remote RCM work runs on trust. Four habits that build it fast.\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
+  "status": "skip"
+ },
+ "2027-01-16-reel": {
+  "topic": "Reel: 4 habits of great remote RCM pros",
+  "video": "reels/0116_reel.mp4",
+  "status": "skip",
+  "caption": "4 habits of great remote RCM professionals.\n\nWhich habit are you building?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Lobby Time\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#remotejobs #rcmcareers #medicalbilling #arcaller #healthcarecareers"
+ },
+ "2027-01-17": {
+  "topic": "Every paid claim is a practice that stays open.",
+  "files": [
+   "posts/0117.jpg"
+  ],
+  "caption": "Behind every paid claim is a practice that can keep caring for patients. That's why RCM work matters.\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
+  "status": "skip"
+ },
+ "2027-01-18": {
+  "topic": "What every appeal letter needs",
+  "files": [
+   "posts/0118_s1.jpg",
+   "posts/0118_s2.jpg",
+   "posts/0118_s3.jpg",
+   "posts/0118_s4.jpg",
+   "posts/0118_s5.jpg"
+  ],
+  "caption": "A strong appeal letter is short, specific and supported. What every one needs.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
+  "status": "skip"
+ },
+ "2027-01-18-greet": {
+  "topic": "Honoring Dr. Martin Luther King Jr.",
+  "files": [
+   "posts/0118_greet.jpg"
+  ],
+  "caption": "Honoring the life and legacy of Dr. Martin Luther King Jr. today.\n\n#mlkday #martinlutherkingjr #rcmaxis #healthcare",
+  "status": "skip"
+ },
+ "2027-01-18-reel": {
+  "topic": "Reel: Two clocks every biller tracks",
+  "video": "reels/0118_reel.mp4",
+  "status": "skip",
+  "caption": "Timely filing vs. appeal deadline: two different clocks.\n\nWhich one do you see most?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#timelyfiling #appeals #medicalbilling #arcaller #rcm"
+ },
+ "2027-01-19": {
+  "topic": "Timely filing vs. appeal deadline",
+  "files": [
+   "posts/0119.jpg"
+  ],
+  "caption": "Two deadlines, often confused. Miss either one and the money is usually gone.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
+  "status": "skip"
+ },
+ "2027-01-20": {
+  "topic": "Keep your CAQH profile current",
+  "files": [
+   "posts/0120_s1.jpg",
+   "posts/0120_s2.jpg",
+   "posts/0120_s3.jpg",
+   "posts/0120_s4.jpg",
+   "posts/0120_s5.jpg"
+  ],
+  "caption": "Payers rely on CAQH. An expired attestation or document can delay enrollment and payments.\n\n#credentialing #providerenrollment #caqh #medicalbilling #rcm",
+  "status": "skip"
+ },
+ "2027-01-20-reel": {
+  "topic": "Reel: Deductible, copay or coinsurance?",
+  "video": "reels/0120_reel.mp4",
+  "status": "skip",
+  "caption": "Deductible, copay or coinsurance? Test yourself.\n\nHow many did you get right?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#patientcollections #medicalbilling #rcm #frontdesk #healthcarecareers"
+ },
+ "2027-01-21": {
+  "topic": "Underpayments hide in the allowed amount.",
+  "files": [
+   "posts/0121.jpg"
+  ],
+  "caption": "A paid claim isn't always a correctly paid claim. Check the allowed amount against the contract.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
+  "status": "skip"
+ },
+ "2027-01-22": {
+  "topic": "Medical necessity in 3 rules",
+  "files": [
+   "posts/0122_s1.jpg",
+   "posts/0122_s2.jpg",
+   "posts/0122_s3.jpg",
+   "posts/0122_s4.jpg",
+   "posts/0122_s5.jpg"
+  ],
+  "caption": "Medical necessity denials start with a mismatch between the diagnosis and the service. Three rules to prevent them.\n\n#medicalcoding #medicalbilling #rcm #revenuecyclemanagement #healthcarecareers",
+  "status": "skip"
+ },
+ "2027-01-22-reel": {
+  "topic": "Reel: Keep CAQH current",
+  "video": "reels/0122_reel.mp4",
+  "status": "skip",
+  "caption": "CAQH: why re-attesting every 120 days matters.\n\nWhich one do you see most?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#credentialing #caqh #providerenrollment #medicalbilling #rcm"
+ },
+ "2027-01-23": {
+  "topic": "Your first 90 days as an AR caller",
+  "files": [
+   "posts/0123.jpg"
+  ],
+  "caption": "Starting in AR this year? Here's what a strong first 90 days looks like.\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
+  "status": "skip"
+ },
+ "2027-01-24": {
+  "topic": "Built for specialty practices.",
+  "files": [
+   "posts/0124.jpg"
+  ],
+  "caption": "Why RCMAXIS focuses on US specialty practices: different codes, different rules, different denials.\n\n#rcmaxis #practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
+  "status": "skip"
+ },
+ "2027-01-24-reel": {
+  "topic": "Reel: A day as a credentialing specialist",
+  "video": "reels/0124_reel.mp4",
+  "status": "skip",
+  "caption": "A day in the life of a credentialing specialist.\n\nWould you enjoy this role?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Lobby Time\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#credentialing #rcmcareers #healthcarecareers #medicalbilling #remotejobs"
+ },
+ "2027-01-25": {
+  "topic": "Patient statements that get paid",
+  "files": [
+   "posts/0125_s1.jpg",
+   "posts/0125_s2.jpg",
+   "posts/0125_s3.jpg",
+   "posts/0125_s4.jpg",
+   "posts/0125_s5.jpg"
+  ],
+  "caption": "A patient who understands the bill is far more likely to pay it. How to make statements clear.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
+  "status": "skip"
+ },
+ "2027-01-26": {
+  "topic": "Good billing protects patients too.",
+  "files": [
+   "posts/0126.jpg"
+  ],
+  "caption": "Accurate billing isn't only about revenue. It protects patients from bills they shouldn't get.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
+  "status": "skip"
+ },
+ "2027-01-26-greet": {
+  "topic": "Happy Republic Day.",
+  "files": [
+   "posts/0126_greet.jpg"
+  ],
+  "caption": "Happy Republic Day from all of us at RCMAXIS. Jai Hind.\n\n#republicday #india #jaihind #rcmaxis",
+  "status": "skip"
+ },
+ "2027-01-26-reel": {
+  "topic": "Reel: Find hidden underpayments",
+  "video": "reels/0126_reel.mp4",
+  "status": "skip",
+  "caption": "Underpayments hide in the allowed amount.\n\nWhich one do you see most?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#underpayments #arcaller #paymentposting #medicalbilling #rcm"
+ },
+ "2027-01-27": {
+  "topic": "Telehealth billing basics",
+  "files": [
+   "posts/0127_s1.jpg",
+   "posts/0127_s2.jpg",
+   "posts/0127_s3.jpg",
+   "posts/0127_s4.jpg",
+   "posts/0127_s5.jpg"
+  ],
+  "caption": "Telehealth claims depend on where the patient is and what the payer allows. The basics to get right.\n\n#medicalcoding #medicalbilling #rcm #revenuecyclemanagement #healthcarecareers",
+  "status": "skip"
+ },
+ "2027-01-28": {
+  "topic": "Clean claim checklist",
+  "files": [
+   "posts/0128.jpg"
+  ],
+  "caption": "Four checks before every claim goes out. Which one catches the most errors at your desk?\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
+  "status": "skip"
+ },
+ "2027-01-28-reel": {
+  "topic": "Reel: Telehealth POS: 02 or 10?",
+  "video": "reels/0128_reel.mp4",
+  "status": "skip",
+  "caption": "Telehealth place of service: 02 or 10?\n\nHow many did you get right?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#telehealth #medicalcoding #medicalbilling #rcm #healthcarecareers"
+ },
+ "2027-01-29": {
+  "topic": "5 lessons from January",
+  "files": [
+   "posts/0129_s1.jpg",
+   "posts/0129_s2.jpg",
+   "posts/0129_s3.jpg",
+   "posts/0129_s4.jpg",
+   "posts/0129_s5.jpg",
+   "posts/0129_s6.jpg",
+   "posts/0129_s7.jpg"
+  ],
+  "caption": "January in five lessons. Save this and share it with your team.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
+  "status": "skip"
+ },
+ "2027-01-30": {
+  "topic": "Getting ready for 2027 roles?",
+  "files": [
+   "posts/0130.jpg"
+  ],
+  "caption": "Hiring at RCMAXIS opens in 2027. The best way to prepare: learn the basics we share here every day.\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
+  "status": "skip"
+ },
+ "2027-01-30-reel": {
+  "topic": "Reel: January in 5 lessons",
+  "video": "reels/0130_reel.mp4",
+  "status": "skip",
+  "caption": "January in 5 lessons.\n\nWhich lesson will you use first?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #rcm #arcaller #medicalcoding #revenuecyclemanagement #healthcarecareers"
  }
 }
