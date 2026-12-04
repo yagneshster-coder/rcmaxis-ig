@@ -154,6 +154,14 @@
       "priscomedcode",
       "klmedicalbilling",
       "contempocoding"
+    ],
+    "2026-12-04": [
+      "kavithas.hr",
+      "vinodini.hr",
+      "npavithra.hr",
+      "cohenscodingconsultingllc",
+      "codify_healthcare",
+      "irez.academy"
     ]
   },
   "skipped": {
@@ -509,7 +517,38 @@
     "harithaatmuri": "spam-like (94 followers / 3289 following), unrelated",
     "jittamahesh4": "AI-generated profile",
     "codermd": "AI-generated profile",
-    "starmedicalcoding": "AI-generated profile"
+    "starmedicalcoding": "AI-generated profile",
+    "browny_kit": "inactive (latest post mid-2026)",
+    "jasminthoughtflows": "inactive",
+    "hr_sindhu_thoughtflows": "inactive (no recent posts)",
+    "santhiya_dharmaraj": "inactive / unrelated",
+    "rcm_healthcare_hiring": "inactive (latest ~Aug-Sep)",
+    "yuvarajv.hr": "AI-generated profile",
+    "varshini_official_0510": "AI-generated profile, unrelated",
+    "benaibrahim15": "unrelated",
+    "__thee___akhil__": "unrelated",
+    "vigneshvike299": "no posts, nutritionist",
+    "_ms_earth_03": "unrelated lifestyle creator",
+    "tophealers123": "unrelated (wellness)",
+    "shivamani1556": "unrelated",
+    "hr_kowsalya.jobs": "generic job agency, inactive",
+    "hr.sakthi.jobs": "generic job agency, inactive",
+    "medical_coder_connect": "inactive (latest ~Sep)",
+    "blesse_sharon_": "private",
+    "saighoshal62": "private",
+    "amutha072": "private",
+    "ca_pri_crown_": "private",
+    "ranjithcat38": "private",
+    "suji02bs": "private",
+    "lavenderbook4": "private",
+    "rithu_rithanya11": "private",
+    "pavii__15": "private",
+    "itzmezoya.18": "private",
+    "cellina_sowju_22": "private",
+    "karthikheberian": "private",
+    "_.swethaarumugam._": "private",
+    "logi94762": "private",
+    "_anitha_03__": "private"
   },
   "pool": [
     "aapcmedicalcoding",
@@ -526,10 +565,11 @@
     "techskills_medicalcoding",
     "hiringalertindia",
     "medical.coder_jobs",
-    "codify_healthcare",
-    "irez.academy",
     "elevate.learningacademy",
-    "elevatediqacademy"
+    "elevatediqacademy",
+    "palmetto_medcode_academy",
+    "codeshift_healthcare_telugu",
+    "careertrack_india"
   ],
   "followers": {
     "2026-11-19": 2,
@@ -542,7 +582,8 @@
     "2026-11-30": 16,
     "2026-12-01": 17,
     "2026-12-02": 19,
-    "2026-12-03": 19
+    "2026-12-03": 19,
+    "2026-12-04": 20
   },
   "dm": {
     "2026-11-23": [
@@ -595,7 +636,7 @@
         "status": "visible",
         "likes": 0,
         "replies": [],
-        "last_checked": "2026-12-03"
+        "last_checked": "2026-12-04"
       },
       {
         "url": "https://www.instagram.com/p/DgCL3FktDEl/",
@@ -604,7 +645,7 @@
         "status": "visible",
         "likes": 0,
         "replies": [],
-        "last_checked": "2026-12-03"
+        "last_checked": "2026-12-04"
       }
     ],
     "2026-12-01": [
@@ -615,7 +656,7 @@
         "status": "visible",
         "likes": 0,
         "replies": [],
-        "last_checked": "2026-12-03"
+        "last_checked": "2026-12-04"
       }
     ],
     "2026-12-02": [
@@ -626,7 +667,7 @@
         "status": "visible",
         "likes": 0,
         "replies": [],
-        "last_checked": "2026-12-03"
+        "last_checked": "2026-12-04"
       }
     ],
     "2026-12-03": [
@@ -636,8 +677,24 @@
         "text": "Congrats to all the CPC achievers. One habit that helps in the first production role: before finalizing a chart, check the payer's policy for that CPT and modifier combination, because a code can be right per guidelines and still deny under the payer's own rules.",
         "status": "visible",
         "likes": 0,
+        "replies": [
+          {
+            "handle": "thought_flows",
+            "text": "Thank you for the Suggestion..@rcm.axis"
+          }
+        ],
+        "last_checked": "2026-12-04"
+      }
+    ],
+    "2026-12-04": [
+      {
+        "url": "https://www.instagram.com/p/DgfGUJMCVSX/",
+        "author": "thought_flows",
+        "text": "Accidental. Per the ICD-10-CM guidelines, if the intent isn't documented you default to accidental, and undetermined is only used when the provider specifically states the intent can't be determined. One more for the exam: underdosing codes are never sequenced first, the condition that got worse goes first.",
+        "status": "visible",
+        "likes": 0,
         "replies": [],
-        "last_checked": "2026-12-03"
+        "last_checked": "2026-12-04"
       }
     ]
   },
