@@ -294,7 +294,7 @@
   "caption": "25, 59, 26, 50 and 76. Save this for your next coding shift.\n\nWhich modifier gets denied most at your work?\n\nFollow @rcm.axis for one RCM tip a day.\n\nMusic: \"Chill Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#medicalbilling #medicalcoding #rcm #arcaller #revenuecyclemanagement #healthcarecareers"
  },
  "2026-12-11": {
-  "topic": "Appeals that win",
+  "topic": "Most appeals lose. This structure wins.",
   "files": [
    "posts/1211_s1.jpg",
    "posts/1211_s2.jpg",
@@ -304,15 +304,17 @@
    "posts/1211_s6.jpg"
   ],
   "caption": "Many denials can be overturned with a clear, well-supported appeal. Here's a structure that keeps appeals tight and complete.\n\nFollow @rcm.axis. We start hiring RCM talent in 2027 and followers hear first.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-12": {
-  "topic": "Read the remark code, not just the denial code.",
+  "topic": "The denial code is only half the story.",
   "files": [
    "posts/1212.jpg"
   ],
   "caption": "The denial code tells you what happened. The remark code usually tells you how to fix it. Read both before you act.\n\nBuilding an RCM career? Follow @rcm.axis. Hiring opens in 2027.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-12-reel": {
   "topic": "Reel: POV: your first payer call",
@@ -331,7 +333,7 @@
   "status": "pending"
  },
  "2026-12-14": {
-  "topic": "Credentialing vs. enrollment vs. contracting",
+  "topic": "Credentialing, enrollment, contracting: not the same",
   "files": [
    "posts/1214_s1.jpg",
    "posts/1214_s2.jpg",
@@ -340,7 +342,8 @@
    "posts/1214_s5.jpg"
   ],
   "caption": "Credentialing, enrollment and contracting are three different steps. Skip one and claims deny.\n\nFollow @rcm.axis. We start hiring RCM talent in 2027 and followers hear first.\n\n#credentialing #providerenrollment #caqh #medicalbilling #rcm",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-14-reel": {
   "topic": "Reel: AR caller to RCM manager: 4 steps",
@@ -351,15 +354,16 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-15": {
-  "topic": "Days in AR",
+  "topic": "How fast does your clinic get paid?",
   "files": [
    "posts/1215.jpg"
   ],
   "caption": "Days in AR shows how quickly your practice turns care into cash. Watch the trend, not just the number.\n\nFollow @rcm.axis for US RCM career tips. Our 2027 hiring news lands here first.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-16": {
-  "topic": "5 ways to collect more at the front desk",
+  "topic": "Collect more before the patient leaves",
   "files": [
    "posts/1216_s1.jpg",
    "posts/1216_s2.jpg",
@@ -369,7 +373,8 @@
    "posts/1216_s6.jpg"
   ],
   "caption": "Patient balances are easiest to collect before the patient leaves. Five habits that help.\n\nShare this with your front desk.\n\nWant to work on US RCM accounts? Follow @rcm.axis. We open hiring in 2027.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-16-reel": {
   "topic": "Reel: Working US hours from India? Read this",
@@ -380,15 +385,16 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-17": {
-  "topic": "Your path into US RCM",
+  "topic": "No auth, no payment: 4 checks",
   "files": [
    "posts/1217.jpg"
   ],
-  "caption": "Nobody starts as an RCM expert. Here's a simple path from your first role to a specialty.\n\nWhere are you on this path?\n\nBuilding an RCM career? Follow @rcm.axis. Hiring opens in 2027.\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
-  "status": "pending"
+  "caption": "Prior auth denials are avoidable. Run these 4 checks before the visit, not after the denial.\n\nBuilding an RCM career? Follow @rcm.axis. Hiring opens in 2027.\n\n#priorauthorization #medicalbilling #arcaller #rcm #revenuecyclemanagement",
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-18": {
-  "topic": "January checklist for US practices",
+  "topic": "January 1 breaks claims. Prepare now.",
   "files": [
    "posts/1218_s1.jpg",
    "posts/1218_s2.jpg",
@@ -398,7 +404,8 @@
    "posts/1218_s6.jpg"
   ],
   "caption": "January brings new deductibles, new codes and new rates. Use this checklist to get ready in December.\n\nSave it for the last week of the year.\n\nFollow @rcm.axis for US RCM career tips. Our 2027 hiring news lands here first.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-18-reel": {
   "topic": "Reel: 3 clues. Name the denial code.",
@@ -409,12 +416,13 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-19": {
-  "topic": "Check the payer portal before you call.",
+  "topic": "Check the portal before you dial",
   "files": [
    "posts/1219.jpg"
   ],
   "caption": "Payer portals answer many questions faster than a phone call. Check first, then call with a specific ask.\n\nFollow @rcm.axis. We start hiring RCM talent in 2027 and followers hear first.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-20": {
   "topic": "Want to build a career in US RCM?",
@@ -433,7 +441,7 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-21": {
-  "topic": "Eligibility denials: 4 causes and fixes",
+  "topic": "The most preventable denial: 4 causes",
   "files": [
    "posts/1221_s1.jpg",
    "posts/1221_s2.jpg",
@@ -442,7 +450,8 @@
    "posts/1221_s5.jpg"
   ],
   "caption": "Eligibility denials are among the most preventable. Four causes and how to stop each one at the front desk.\n\nWant to work on US RCM accounts? Follow @rcm.axis. We open hiring in 2027.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-22": {
   "topic": "Holiday weeks slow everything down.",
@@ -461,7 +470,7 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-23": {
-  "topic": "New patient or established?",
+  "topic": "New or established? One rule decides",
   "files": [
    "posts/1223_s1.jpg",
    "posts/1223_s2.jpg",
@@ -470,15 +479,17 @@
    "posts/1223_s5.jpg"
   ],
   "caption": "New or established patient? The 3-year rule decides, and payers check it closely.\n\nSave this for your next E/M review.\n\nFollow @rcm.axis for US RCM career tips. Our 2027 hiring news lands here first.\n\n#medicalcoding #medicalbilling #rcm #revenuecyclemanagement #healthcarecareers",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-24": {
-  "topic": "Soft skills that make great AR callers",
+  "topic": "Soft skills that make payer reps help you",
   "files": [
    "posts/1224.jpg"
   ],
   "caption": "Technical knowledge gets you into AR. These habits make you great at it.\n\nWhich one are you working on?\n\nWant to work on US RCM accounts? Follow @rcm.axis. We open hiring in 2027.\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-24-greet": {
   "topic": "Home for the holidays.",
@@ -537,7 +548,7 @@
   "status": "pending"
  },
  "2026-12-28": {
-  "topic": "5 RCM terms every beginner should know",
+  "topic": "Learn these 5 terms before day one",
   "files": [
    "posts/1228_s1.jpg",
    "posts/1228_s2.jpg",
@@ -548,7 +559,8 @@
    "posts/1228_s7.jpg"
   ],
   "caption": "Every field has its own language. Five RCM terms to learn first.\n\nWhich term confused you most when you started?\n\nBuilding an RCM career? Follow @rcm.axis. Hiring opens in 2027.\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-28-reel": {
   "topic": "Reel: 5 AR interview questions you'll face",
@@ -559,15 +571,16 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-29": {
-  "topic": "Deductible vs. copay vs. coinsurance",
+  "topic": "Why patients still owe after paying copay",
   "files": [
    "posts/1229.jpg"
   ],
   "caption": "Three patient cost terms that get mixed up all the time. Know the difference before you bill the patient.\n\nWant to work on US RCM accounts? Follow @rcm.axis. We open hiring in 2027.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-30": {
-  "topic": "5 revenue cycle goals for 2027",
+  "topic": "5 habits for a cleaner 2027",
   "files": [
    "posts/1230_s1.jpg",
    "posts/1230_s2.jpg",
@@ -576,7 +589,8 @@
    "posts/1230_s5.jpg"
   ],
   "caption": "Five revenue cycle goals for 2027. Pick one and start in January.\n\nSave this for your planning.\n\nFollow @rcm.axis. We start hiring RCM talent in 2027 and followers hear first.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2026-12-30-reel": {
   "topic": "Reel: December in 5 lessons",
@@ -595,7 +609,7 @@
   "status": "pending"
  },
  "2027-01-01": {
-  "topic": "5 things that change in January",
+  "topic": "5 things that reset on January 1",
   "files": [
    "posts/0101_s1.jpg",
    "posts/0101_s2.jpg",
@@ -605,7 +619,8 @@
    "posts/0101_s6.jpg"
   ],
   "caption": "January 1 resets more than the calendar. Five things that change for US practices, and what to do about each.\n\nSave this for your January checklist.\n\nWant to work on US RCM accounts? Follow @rcm.axis. We open hiring in 2027.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-01-greet": {
   "topic": "Hello, 2027.",
@@ -640,7 +655,7 @@
   "status": "pending"
  },
  "2027-01-04": {
-  "topic": "January eligibility checklist",
+  "topic": "Re-verify everyone in January. Here's how.",
   "files": [
    "posts/0104_s1.jpg",
    "posts/0104_s2.jpg",
@@ -649,7 +664,8 @@
    "posts/0104_s5.jpg"
   ],
   "caption": "Coverage changes over the holidays. A January eligibility check on every patient prevents weeks of rework.\n\nShare this with your front desk.\n\nWant to work on US RCM accounts? Follow @rcm.axis. We open hiring in 2027.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-04-reel": {
   "topic": "Reel: CO or PR? Test yourself",
@@ -660,15 +676,16 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-05": {
-  "topic": "3 denials to expect in January",
+  "topic": "3 denials every January brings",
   "files": [
    "posts/0105.jpg"
   ],
   "caption": "Three denials that spike every January, and why. Which one hits your desk most?\n\nBuilding an RCM career? Follow @rcm.axis. Hiring opens in 2027.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-06": {
-  "topic": "How coders stay current each January",
+  "topic": "Last year's codes get denied now",
   "files": [
    "posts/0106_s1.jpg",
    "posts/0106_s2.jpg",
@@ -677,7 +694,8 @@
    "posts/0106_s5.jpg"
   ],
   "caption": "Every January the CPT code set changes. How coders keep up, and where old codes cause new denials.\n\nFollow @rcm.axis for US RCM career tips. Our 2027 hiring news lands here first.\n\n#medicalcoding #medicalbilling #rcm #revenuecyclemanagement #healthcarecareers",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-06-reel": {
   "topic": "Reel: Coder or AR caller? Pick right",
@@ -696,7 +714,7 @@
   "status": "pending"
  },
  "2027-01-08": {
-  "topic": "Collect at the visit: 4 steps",
+  "topic": "Collect now, not in 90 days",
   "files": [
    "posts/0108_s1.jpg",
    "posts/0108_s2.jpg",
@@ -705,7 +723,8 @@
    "posts/0108_s5.jpg"
   ],
   "caption": "Patient balances are easiest to collect at the visit. Four steps that make it routine.\n\nBuilding an RCM career? Follow @rcm.axis. Hiring opens in 2027.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-08-reel": {
   "topic": "Reel: 120 days old. Still got paid.",
@@ -716,12 +735,13 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-09": {
-  "topic": "What does a credentialing specialist do?",
+  "topic": "Post it right: 4 checks first",
   "files": [
    "posts/0109.jpg"
   ],
-  "caption": "Credentialing is one of the quietest and most important roles in RCM. Here's what the job looks like.\n\nWant to work on US RCM accounts? Follow @rcm.axis. We open hiring in 2027.\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
-  "status": "pending"
+  "caption": "Most posting errors start before the first click. 4 checks before you post a payment.\n\nFollow @rcm.axis. We start hiring RCM talent in 2027 and followers hear first.\n\n#paymentposting #medicalbilling #arcaller #rcm #revenuecyclemanagement",
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-10": {
   "topic": "Consistency beats intensity.",
@@ -740,7 +760,7 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-11": {
-  "topic": "CARC vs. RARC",
+  "topic": "Two codes on every denial. Read both.",
   "files": [
    "posts/0111_s1.jpg",
    "posts/0111_s2.jpg",
@@ -750,7 +770,8 @@
    "posts/0111_s6.jpg"
   ],
   "caption": "CARC tells you why. RARC tells you what to do next. Read both before working a denial.\n\nSave this for posting day.\n\nFollow @rcm.axis for US RCM career tips. Our 2027 hiring news lands here first.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-12": {
   "topic": "Group codes: who owns the balance?",
@@ -769,7 +790,7 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-13": {
-  "topic": "How to work a denial in 5 steps",
+  "topic": "Work any denial in 5 steps",
   "files": [
    "posts/0113_s1.jpg",
    "posts/0113_s2.jpg",
@@ -779,15 +800,17 @@
    "posts/0113_s6.jpg"
   ],
   "caption": "Five steps to work any denial, from reading the codes to stopping it from coming back.\n\nBuilding an RCM career? Follow @rcm.axis. Hiring opens in 2027.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-14": {
-  "topic": "Track your first-pass rate from week one.",
+  "topic": "Track first-pass rate from week one.",
   "files": [
    "posts/0114.jpg"
   ],
   "caption": "Start 2027 by measuring first-pass payment. You can't improve what you don't track.\n\nFollow @rcm.axis for US RCM career tips. Our 2027 hiring news lands here first.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-14-greet": {
   "topic": "Happy Lohri, Uttarayan, Makar Sankranti and Pongal.",
@@ -806,7 +829,7 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-15": {
-  "topic": "Medicare Parts A, B, C and D",
+  "topic": "Medicare A, B, C, D: who pays?",
   "files": [
    "posts/0115_s1.jpg",
    "posts/0115_s2.jpg",
@@ -816,7 +839,8 @@
    "posts/0115_s6.jpg"
   ],
   "caption": "Medicare has four parts, and billing the wrong one is a guaranteed denial. Here's who covers what.\n\nFollow @rcm.axis. We start hiring RCM talent in 2027 and followers hear first.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-16": {
   "topic": "4 habits of great remote RCM pros",
@@ -835,15 +859,16 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-17": {
-  "topic": "Every paid claim is a practice that stays open.",
+  "topic": "Every paid claim keeps a clinic open.",
   "files": [
    "posts/0117.jpg"
   ],
   "caption": "Behind every paid claim is a practice that can keep caring for patients. That's why RCM work matters.\n\nWant to work on US RCM accounts? Follow @rcm.axis. We open hiring in 2027.\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-18": {
-  "topic": "What every appeal letter needs",
+  "topic": "Appeal letters that make yes easy",
   "files": [
    "posts/0118_s1.jpg",
    "posts/0118_s2.jpg",
@@ -852,7 +877,8 @@
    "posts/0118_s5.jpg"
   ],
   "caption": "A strong appeal letter is short, specific and supported. What every one needs.\n\nFollow @rcm.axis. We start hiring RCM talent in 2027 and followers hear first.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-18-greet": {
   "topic": "Honoring Dr. Martin Luther King Jr.",
@@ -871,15 +897,16 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-19": {
-  "topic": "Timely filing vs. appeal deadline",
+  "topic": "Two deadlines. Miss either, lose the claim.",
   "files": [
    "posts/0119.jpg"
   ],
   "caption": "Two deadlines, often confused. Miss either one and the money is usually gone.\n\nFollow @rcm.axis for US RCM career tips. Our 2027 hiring news lands here first.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-20": {
-  "topic": "Keep your CAQH profile current",
+  "topic": "A stale CAQH profile stops payments",
   "files": [
    "posts/0120_s1.jpg",
    "posts/0120_s2.jpg",
@@ -888,7 +915,8 @@
    "posts/0120_s5.jpg"
   ],
   "caption": "Payers rely on CAQH. An expired attestation or document can delay enrollment and payments.\n\nWant to work on US RCM accounts? Follow @rcm.axis. We open hiring in 2027.\n\n#credentialing #providerenrollment #caqh #medicalbilling #rcm",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-20-reel": {
   "topic": "Reel: CO-22: the patient has other insurance",
@@ -907,7 +935,7 @@
   "status": "pending"
  },
  "2027-01-22": {
-  "topic": "Medical necessity in 3 rules",
+  "topic": "No medical necessity, no payment",
   "files": [
    "posts/0122_s1.jpg",
    "posts/0122_s2.jpg",
@@ -916,7 +944,8 @@
    "posts/0122_s5.jpg"
   ],
   "caption": "Medical necessity denials start with a mismatch between the diagnosis and the service. Three rules to prevent them.\n\nFollow @rcm.axis for US RCM career tips. Our 2027 hiring news lands here first.\n\n#medicalcoding #medicalbilling #rcm #revenuecyclemanagement #healthcarecareers",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-22-reel": {
   "topic": "Reel: CPC, CPB or CRCR? Start here",
@@ -951,7 +980,7 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-25": {
-  "topic": "Patient statements that get paid",
+  "topic": "Patient statements that actually get paid",
   "files": [
    "posts/0125_s1.jpg",
    "posts/0125_s2.jpg",
@@ -960,7 +989,8 @@
    "posts/0125_s5.jpg"
   ],
   "caption": "A patient who understands the bill is far more likely to pay it. How to make statements clear.\n\nWant to work on US RCM accounts? Follow @rcm.axis. We open hiring in 2027.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-26": {
   "topic": "Good billing protects patients too.",
@@ -987,7 +1017,7 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-27": {
-  "topic": "Telehealth billing basics",
+  "topic": "Telehealth: where the patient sits matters",
   "files": [
    "posts/0127_s1.jpg",
    "posts/0127_s2.jpg",
@@ -996,15 +1026,17 @@
    "posts/0127_s5.jpg"
   ],
   "caption": "Telehealth claims depend on where the patient is and what the payer allows. The basics to get right.\n\nFollow @rcm.axis for US RCM career tips. Our 2027 hiring news lands here first.\n\n#medicalcoding #medicalbilling #rcm #revenuecyclemanagement #healthcarecareers",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-28": {
-  "topic": "Clean claim checklist",
+  "topic": "Run this checklist before every claim",
   "files": [
    "posts/0128.jpg"
   ],
   "caption": "Four checks before every claim goes out. Which one catches the most errors at your desk?\n\nWant to work on US RCM accounts? Follow @rcm.axis. We open hiring in 2027.\n\n#arcaller #accountsreceivable #denialmanagement #medicalbilling #rcm",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-28-reel": {
   "topic": "Reel: CO-97: paid inside another service",
@@ -1015,7 +1047,7 @@
   "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-29": {
-  "topic": "5 lessons from January",
+  "topic": "5 January lessons worth saving",
   "files": [
    "posts/0129_s1.jpg",
    "posts/0129_s2.jpg",
@@ -1026,15 +1058,17 @@
    "posts/0129_s7.jpg"
   ],
   "caption": "January in five lessons. Save this and share it with your team.\n\nBuilding an RCM career? Follow @rcm.axis. Hiring opens in 2027.\n\n#practicemanagement #medicalbilling #revenuecycle #rcm #healthcarefinance",
-  "status": "pending"
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-30": {
-  "topic": "Getting ready for 2027 roles?",
+  "topic": "Write notes your teammate can finish.",
   "files": [
    "posts/0130.jpg"
   ],
-  "caption": "Hiring at RCMAXIS opens in 2027. The best way to prepare: learn the basics we share here every day.\n\n#rcmcareers #healthcarecareers #medicalbilling #medicalcoding #remotejobs",
-  "status": "pending"
+  "caption": "Good notes are how your lead decides who gets the harder accounts.\n\nWhat do you always put in a claim note?\n\nFollow @rcm.axis for US RCM career tips. Our 2027 hiring news lands here first.\n\n#arcaller #accountsreceivable #rcmcareers #medicalbilling #rcm",
+  "status": "pending",
+  "version": "v2 2026-12-10 (content_rules.md)"
  },
  "2027-01-30-reel": {
   "topic": "Reel: Hiring opens in 2027. Get ready",
