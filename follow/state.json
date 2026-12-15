@@ -223,6 +223,12 @@
       "logeshwaran_thoughtflowssalem",
       "aapc_chennai_local_chapter",
       "touchstonemedicalcoding"
+    ],
+    "2026-12-15": [
+      "smcacademyllc",
+      "ccoacademy",
+      "billingncoding",
+      "sujithdgreat"
     ]
   },
   "skipped": {
@@ -731,15 +737,37 @@
     "pmbausa": "inactive since 2025",
     "nida.ribn": "private",
     "sharanya_kumaresan": "private, 0 posts",
-    "meghathoughtflows": "inactive since 2025"
+    "meghathoughtflows": "inactive since 2025",
+    "codeambci": "13K followers page, low follow-back odds",
+    "medical_coding_updates_2.0": "8.9K page, reposts of medical_coding_updates",
+    "iamnhacertified": "5K org page following 80, low follow-back odds",
+    "akash_s_r_off": "fashion creator, unrelated",
+    "sushmithaj3": "private",
+    "dharshinik73": "private, no posts",
+    "recruiter568": "generic non-RCM job posts (Swiggy etc); follows us",
+    "aiswarya_poovassery": "private",
+    "codingclarified_": "AI content mill, follows 1",
+    "shannon_simmons18": "unrelated, follows 6.5K",
+    "charinetaylor": "voice actor, unrelated",
+    "maditaylor13": "inactive since 2020",
+    "autumnotamber": "private",
+    "tupakulasowmya23": "private, no posts",
+    "shyam_gosa": "AI-generated profile flag, no posts",
+    "hey_nithish": "inactive, unrelated",
+    "malyala_monika": "private",
+    "abycastillo16": "private",
+    "thanzii_azeez": "private",
+    "rivers.tess": "no posts",
+    "deresa01": "inactive since 2022",
+    "prncodingedu": "no post in ~60+ days",
+    "obtenir_solutions": "hiring page (possible RCM company)",
+    "asprcm_solutions": "RCM company (competitor)",
+    "mastercharge.rcm": "RCM company (competitor)",
+    "millenium_medical_billing": "billing company (competitor)",
+    "flowzstaffing": "staffing company"
   },
   "pool": [
     "aapcmedicalcoding",
-    "codeambci",
-    "smcacademyllc",
-    "ccoacademy",
-    "iamnhacertified",
-    "medical_coding_updates_2.0",
     "ipdrg_medical_coding_training",
     "successmedicalcodinghyderabad",
     "techskills_medicalcoding",
@@ -757,7 +785,13 @@
     "osteocodeacademy.in",
     "indiasmartlearninghub",
     "eyacademy.smcb",
-    "medicalcoding_online"
+    "medicalcoding_online",
+    "notyour.niloufer",
+    "bharathi_inbam",
+    "skmuneera16",
+    "godavarthisusmitha",
+    "ishaa_shyam07",
+    "ash.achu90"
   ],
   "followers": {
     "2026-11-19": 2,
@@ -777,7 +811,8 @@
     "2026-12-09": 27,
     "2026-12-10": 29,
     "2026-12-11": 31,
-    "2026-12-14": 38
+    "2026-12-14": 38,
+    "2026-12-15": 42
   },
   "dm": {
     "2026-11-23": [
@@ -859,6 +894,12 @@
       "logeshwaran_thoughtflowssalem",
       "aapc_chennai_local_chapter",
       "touchstonemedicalcoding"
+    ],
+    "2026-12-15": [
+      "smcacademyllc",
+      "ccoacademy",
+      "billingncoding",
+      "sujithdgreat"
     ]
   },
   "dm_replies": {
@@ -879,7 +920,9 @@
     "itsacoderslife": "2026-12-14 DM not delivered: account does not allow message requests from everyone",
     "yashaswini_raghu": "~2026-12-12 DM \"Coding traing and job\" (left unread); she follows us; draft for Yagnesh",
     "the.medcodist": "~2026-12-12 reacted thumbs-up to our DM; no action",
-    "us_health_care_muchatlu(name)": "~2026-12-11 auto-reply asking to follow page + WhatsApp channel link; no action"
+    "us_health_care_muchatlu(name)": "~2026-12-11 auto-reply asking to follow page + WhatsApp channel link; no action",
+    "ccoacademy": "2026-12-15 auto-reply (away, helpdesk link); no action",
+    "mr.pinkman348": "2026-12-15 message request \"What is your phone number?\" (not followed, likely spam); left unanswered"
   },
   "commented": {
     "2026-11-30": [
@@ -907,10 +950,10 @@
         "url": "https://www.instagram.com/p/DgHyS9wk2P-/",
         "author": "hiringalertindia",
         "text": "For anyone starting in coding without a certificate yet: read the full op note before picking a CPT, and check NCCI edits on every code pair. Clean edits are what most coding audits actually score you on.",
-        "status": "visible",
+        "status": "post gone",
         "likes": 0,
         "replies": [],
-        "last_checked": "2026-12-14"
+        "last_checked": "2026-12-15"
       }
     ],
     "2026-12-02": [
@@ -921,7 +964,7 @@
         "status": "visible",
         "likes": 0,
         "replies": [],
-        "last_checked": "2026-12-14"
+        "last_checked": "2026-12-15"
       }
     ],
     "2026-12-03": [
@@ -937,7 +980,7 @@
             "text": "Thank you for the Suggestion..@rcm.axis"
           }
         ],
-        "last_checked": "2026-12-14"
+        "last_checked": "2026-12-15"
       }
     ],
     "2026-12-04": [
@@ -953,7 +996,7 @@
             "text": "kindly check your DM!"
           }
         ],
-        "last_checked": "2026-12-14"
+        "last_checked": "2026-12-15"
       }
     ],
     "2026-12-07": [
@@ -964,7 +1007,7 @@
         "status": "visible",
         "likes": 0,
         "replies": [],
-        "last_checked": "2026-12-14"
+        "last_checked": "2026-12-15"
       }
     ],
     "2026-12-09": [
@@ -975,7 +1018,7 @@
         "status": "visible",
         "likes": 0,
         "replies": [],
-        "last_checked": "2026-12-14"
+        "last_checked": "2026-12-15"
       }
     ],
     "2026-12-10": [
@@ -991,7 +1034,7 @@
             "text": "Kindly Check Your DM!"
           }
         ],
-        "last_checked": "2026-12-14",
+        "last_checked": "2026-12-15",
         "post_likes": 212,
         "post_comments": 43
       }
@@ -1009,7 +1052,7 @@
             "text": "@rcm.axis Done! I've sent it over, take a look in your DMs. (auto-reply)"
           }
         ],
-        "last_checked": "2026-12-14",
+        "last_checked": "2026-12-15",
         "post_likes": 128,
         "post_comments": 348
       },
@@ -1018,9 +1061,9 @@
         "author": "day_with_jans",
         "text": "The first few months on production targets are the hardest. What helps most is keeping a small notes file of the guidelines you look up again and again, so accuracy stays steady while your speed builds. Audit scores usually matter more than raw chart count early on.",
         "status": "visible",
-        "likes": 0,
+        "likes": 1,
         "replies": [],
-        "last_checked": "2026-12-14",
+        "last_checked": "2026-12-15",
         "post_likes": 494,
         "post_comments": 8
       }
@@ -1033,9 +1076,22 @@
         "status": "visible",
         "likes": 0,
         "replies": [],
-        "last_checked": "2026-12-14",
+        "last_checked": "2026-12-15",
         "post_likes": 131,
         "post_comments": 63
+      }
+    ],
+    "2026-12-15": [
+      {
+        "url": "https://www.instagram.com/p/Dg36xcWyCck/",
+        "author": "thought_flows",
+        "text": "A 99% is outstanding. For anyone aiming for a score like this: during mock tests, read the guidelines and parenthetical notes in the CPT book for every section you open, because many CPC questions are decided by those notes rather than by the code itself.",
+        "status": "visible",
+        "likes": 0,
+        "replies": [],
+        "last_checked": "2026-12-15",
+        "post_likes": 179,
+        "post_comments": 12
       }
     ]
   },
@@ -1089,6 +1145,12 @@
       "logeshwaran_thoughtflowssalem": "V4",
       "aapc_chennai_local_chapter": "V5",
       "touchstonemedicalcoding": "V1"
+    },
+    "2026-12-15": {
+      "smcacademyllc": "V2",
+      "ccoacademy": "V3",
+      "billingncoding": "V4",
+      "sujithdgreat": "V5"
     }
   }
 }
