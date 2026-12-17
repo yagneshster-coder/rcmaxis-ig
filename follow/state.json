@@ -110,7 +110,9 @@
    "dharshini.hr",
    "nikhil_photogs",
    "lrmedicalbiller",
-   "ar_caller_hub"
+   "ar_caller_hub",
+   "r.c.m_job_updates",
+   "haripriya_kandasamy__"
   ],
   "2026-11-27": [
    "v.i.c.k.y_hr",
@@ -233,6 +235,16 @@
   "2026-12-16": [
    "ar_caller_medical_coder",
    "ar_caller_job_updates"
+  ],
+  "2026-12-17": [
+   "srividhya.hr",
+   "sreelekha.hr",
+   "priyankathoughtflows",
+   "vidyathoughtflows",
+   "ipdrg_medical_coding_training",
+   "future_of_medical_coding",
+   "medical_coding_adda08",
+   "ipdrghealthcare"
   ]
  },
  "skipped": {
@@ -262,7 +274,7 @@
   "medicalbillingbybilal": "inactive (>60 days)",
   "arslankhanrcm": "inactive (>60 days)",
   "rcm_specialist": "no posts",
-  "qualityrevenuerecovery": "inactive >60d",
+  "qualityrevenuerecovery": "inactive since Feb 2026; US billing consultant (competitor-ish) (2026-12-17)",
   "askthebiller": "inactive since ~Sep 2026",
   "medicalcodingwithashish": "inactive since ~Sep 2026",
   "hirewithjanani": "inactive since ~Jul 2026",
@@ -410,7 +422,7 @@
   "vignesh12_alle": "private",
   "yssasamira_04": "private",
   "med._code": "private",
-  "medicalcoding_online": "inactive since Jul 2026",
+  "medicalcoding_online": "inactive since Jul 2026 (2026-12-17)",
   "medicoder_bridge": "1 old post, inactive",
   "decodecpc": "latest post stale",
   "codercpc": "0 followers, 1 post",
@@ -425,7 +437,7 @@
   "lingareddyjhanu": "no posts",
   "kalaivanihr": "no posts",
   "aru_na5825": "no posts",
-  "_hr_recruiter": "AI-generated profile flag",
+  "_hr_recruiter": "AI-generated profile flag (2026-12-17)",
   "drx_rekhashinde_212": "private",
   "anuraja.gurram": "private",
   "madhuri0314": "no posts",
@@ -518,7 +530,7 @@
   "codingmaterials": "inactive (2021)",
   "dlfhub_chennai": "unrelated (corporate life/jobs)",
   "code.breakers25": "inactive >60d",
-  "sathish_amaresam": "inactive since 2023",
+  "sathish_amaresam": "inactive since Jan 2023 (2026-12-17)",
   "balajithas": "1 old post",
   "rxcracker": "unrelated (pharma)",
   "rctyner": "unrelated personal",
@@ -590,8 +602,8 @@
   "codermd": "AI-generated profile",
   "starmedicalcoding": "AI-generated profile",
   "browny_kit": "inactive (latest post mid-2026)",
-  "jasminthoughtflows": "inactive",
-  "hr_sindhu_thoughtflows": "inactive (no recent posts)",
+  "jasminthoughtflows": "inactive, latest grid post Jan 2025 (2026-12-17)",
+  "hr_sindhu_thoughtflows": "AI-generated profile flag (2026-12-17)",
   "santhiya_dharmaraj": "inactive / unrelated",
   "rcm_healthcare_hiring": "no post since ~Oct 20",
   "yuvarajv.hr": "AI-generated profile flag",
@@ -748,7 +760,7 @@
   "akash_s_r_off": "fashion creator, unrelated",
   "sushmithaj3": "private",
   "dharshinik73": "private, no posts",
-  "recruiter568": "generic non-RCM job posts (Swiggy etc); follows us",
+  "recruiter568": "generic recruiter (cinema jobs), unrelated (2026-12-17)",
   "aiswarya_poovassery": "private",
   "codingclarified_": "AI content mill, follows 1",
   "shannon_simmons18": "unrelated, follows 6.5K",
@@ -807,11 +819,20 @@
   "ccs_prep": "no posts",
   "medical_coding_jobupdates": "inactive (Sep 2026)",
   "future_hcc_coder_hub": "inactive (Jun 2026)",
-  "aranalystopenings": "inactive, pay-after-placement"
+  "aranalystopenings": "inactive, pay-after-placement",
+  "padmabapurao143": "private (2026-12-17)",
+  "ruuchuuuuu": "private (2026-12-17)",
+  "anukri4911": "general BPO recruiter, not healthcare (2026-12-17)",
+  "dr.supriyaj": "physiotherapist, unrelated (2026-12-17)",
+  "drsushmitharathod": "private (2026-12-17)",
+  "namma_ooru_hr": "general HR/tax content, <100 followers (2026-12-17)",
+  "kellyjgreco": "23K followers; US billing company owner (competitor) (2026-12-17)",
+  "aapcmedicalcoding": "tiny page (50 followers, follows 0) (2026-12-17)",
+  "certified_professional_coders": "3 followers (2026-12-17)",
+  "osteocodeacademy.in": "40 followers (2026-12-17)",
+  "r.c.m_job_updates": "already followed (backfill) (2026-12-17)"
  },
  "pool": [
-  "aapcmedicalcoding",
-  "ipdrg_medical_coding_training",
   "successmedicalcodinghyderabad",
   "techskills_medicalcoding",
   "elevatediqacademy",
@@ -825,14 +846,12 @@
   "matrix_medical_codingacademy",
   "freshersvoice",
   "chennaiwalkins18",
-  "osteocodeacademy.in",
   "indiasmartlearninghub",
   "eyacademy.smcb",
   "hcc_coders_media",
   "yourhcccoder_official",
   "ipdrg_memes",
   "ar_analyst",
-  "certified_professional_coders",
   "medical_codinginfo",
   "srimedcodeacademy"
  ],
@@ -856,7 +875,8 @@
   "2026-12-11": 31,
   "2026-12-14": 38,
   "2026-12-15": 42,
-  "2026-12-16": 45
+  "2026-12-16": 45,
+  "2026-12-17": 44
  },
  "dm": {
   "2026-11-23": [
@@ -948,6 +968,16 @@
   "2026-12-16": [
    "ar_caller_medical_coder",
    "ar_caller_job_updates"
+  ],
+  "2026-12-17": [
+   "srividhya.hr",
+   "sreelekha.hr",
+   "priyankathoughtflows",
+   "vidyathoughtflows",
+   "ipdrg_medical_coding_training",
+   "future_of_medical_coding",
+   "medical_coding_adda08",
+   "ipdrghealthcare"
   ]
  },
  "dm_replies": {
@@ -972,7 +1002,8 @@
   "ccoacademy": "2026-12-15 auto-reply (away, helpdesk link); no action",
   "mr.pinkman348": "2026-12-15 message request \"What is your phone number?\" (not followed, likely spam); left unanswered",
   "ar_caller_job_updates": "2026-12-16 replied \"Sure\" to follow-back DM; one-line thanks sent 2026-12-16",
-  "sujithdgreat": "~2026-12-15 DM \"Hi\" (left unread); draft for Yagnesh"
+  "sujithdgreat": "~2026-12-15 DM \"Hi\" (left unread); draft for Yagnesh",
+  "sreelekha.hr": "2026-12-17 replied \"Hii\" to follow-back DM; no reply sent, draft for Yagnesh"
  },
  "commented": {
   "2026-11-30": [
@@ -1030,7 +1061,7 @@
       "text": "Thank you for the Suggestion..@rcm.axis"
      }
     ],
-    "last_checked": "2026-12-16"
+    "last_checked": "2026-12-17"
    }
   ],
   "2026-12-04": [
@@ -1046,7 +1077,7 @@
       "text": "kindly check your DM!"
      }
     ],
-    "last_checked": "2026-12-16"
+    "last_checked": "2026-12-17"
    }
   ],
   "2026-12-07": [
@@ -1057,7 +1088,7 @@
     "status": "visible",
     "likes": 0,
     "replies": [],
-    "last_checked": "2026-12-16"
+    "last_checked": "2026-12-17"
    }
   ],
   "2026-12-09": [
@@ -1068,7 +1099,7 @@
     "status": "visible",
     "likes": 0,
     "replies": [],
-    "last_checked": "2026-12-16"
+    "last_checked": "2026-12-17"
    }
   ],
   "2026-12-10": [
@@ -1084,7 +1115,7 @@
       "text": "Kindly Check Your DM!"
      }
     ],
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "post_likes": 212,
     "post_comments": 43
    }
@@ -1102,7 +1133,7 @@
       "text": "@rcm.axis Done! I've sent it over, take a look in your DMs. (auto-reply)"
      }
     ],
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "post_likes": 128,
     "post_comments": 348
    },
@@ -1113,7 +1144,7 @@
     "status": "visible",
     "likes": 1,
     "replies": [],
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "post_likes": 494,
     "post_comments": 8
    }
@@ -1126,7 +1157,7 @@
     "status": "visible",
     "likes": 0,
     "replies": [],
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "post_likes": 131,
     "post_comments": 63
    }
@@ -1139,7 +1170,7 @@
     "status": "visible",
     "likes": 0,
     "replies": [],
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "post_likes": 179,
     "post_comments": 12
    }
@@ -1152,7 +1183,20 @@
     "status": "visible",
     "likes": 0,
     "replies": [],
-    "last_checked": "2026-12-16"
+    "last_checked": "2026-12-17"
+   }
+  ],
+  "2026-12-17": [
+   {
+    "url": "https://www.instagram.com/p/Dg0NgWuTsd6/",
+    "author": "gaurinegitalks",
+    "text": "Tip for everyone asking how to apply: search the role on the company's official careers site and apply there directly. A genuine employer never asks for a registration fee or service charge to get you an interview, so treat any such request as a red flag.",
+    "status": "visible",
+    "likes": 0,
+    "replies": [],
+    "last_checked": "2026-12-17",
+    "post_likes": 894,
+    "post_comments": 425
    }
   ]
  },
@@ -1216,6 +1260,16 @@
   "2026-12-16": {
    "ar_caller_medical_coder": "V1",
    "ar_caller_job_updates": "V2"
+  },
+  "2026-12-17": {
+   "srividhya.hr": "V3",
+   "sreelekha.hr": "V4",
+   "priyankathoughtflows": "V5",
+   "vidyathoughtflows": "V1",
+   "ipdrg_medical_coding_training": "V2",
+   "future_of_medical_coding": "V3",
+   "medical_coding_adda08": "V4",
+   "ipdrghealthcare": "V5"
   }
  }
 }
